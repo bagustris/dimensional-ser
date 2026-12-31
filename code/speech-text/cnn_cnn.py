@@ -9,7 +9,7 @@ import pandas as pd
 import keras.backend as K
 from keras.models import Model, Sequential
 from keras.layers import Input, Dense, Masking, CuDNNLSTM, TimeDistributed, \
-                         Bidirectional, Flatten, \
+                         Bidirectional, Flatten, Convolution1D, \
                          Embedding, Dropout, Flatten, BatchNormalization, \
                          RNN, concatenate, Activation
 from keras.callbacks import EarlyStopping
