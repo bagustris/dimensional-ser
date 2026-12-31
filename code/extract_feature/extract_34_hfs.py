@@ -4,7 +4,7 @@
 import numpy as np
 feat_pad = np.load('../data/feat_34_float.npy')
 
-feat_pad_float = feat_pad.astype(feat_pad)
+feat_pad_float = feat_pad.astype(float)
 
 feat_pad_float[feat_pad_float==0] =np.nan
 

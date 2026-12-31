@@ -4,6 +4,7 @@ from pyAudioAnalysis import audioBasicIO
 from pyAudioAnalysis import audioFeatureExtraction
 import glob
 import os
+import numpy as np
 from keras.preprocessing import sequence
 
 data_path = '/media/bagus/data01/dataset/IEMOCAP_full_release/'
@@ -23,6 +24,6 @@ for f in files:
                                                             0.010*Fs)
     feat.append(F.transpose())
 
-feat_pad = sequence.pad_sequences(feat, dtype='float64)
+feat_pad = sequence.pad_sequences(feat, dtype='float64')
 np.save('../data/feat_34.npy', feat_pad)
 
